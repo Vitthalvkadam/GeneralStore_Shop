@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-ink antialiased;
+    background-color: #ffe0c2;
+    background-image: radial-gradient(#d9a97f 1.3px, transparent 1.3px);
+    background-size: 22px 22px;
+  }
+  h1, h2, h3 { @apply font-display font-bold; }
+  :focus-visible { outline: 3px solid #6d4fd8; outline-offset: 2px; }
+}
+
+@layer components {
+  .card { @apply bg-cream border-[2.5px] border-ink rounded-3xl shadow-pop; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-display font-semibold text-ink bg-cream
+      border-[2.5px] border-ink rounded-2xl px-4 py-2.5 shadow-popsm cursor-pointer
+      active:translate-x-[3px] active:translate-y-[3px] active:shadow-none
+      disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-green { @apply bg-mint; }
+  .btn-orange { @apply bg-tangerine; }
+  .btn-yellow { @apply bg-sun; }
+  .btn-red { @apply bg-berry; }
+  .btn-sm { @apply px-3 py-1.5 text-sm rounded-xl; }
+  .input {
+    @apply w-full bg-cream border-[2.5px] border-ink rounded-2xl px-4 py-3 font-semibold
+      placeholder:text-brown/60 focus:outline-none focus:ring-4 focus:ring-tangerine/50;
+  }
+  .label { @apply block font-display font-semibold text-sm mb-1.5; }
+  .chip {
+    @apply inline-flex items-center gap-1.5 whitespace-nowrap border-2 border-ink rounded-full px-3.5 py-1.5
+      text-sm font-bold bg-cream cursor-pointer;
+  }
+  .chip-on { @apply bg-sun; }
+  .badge { @apply inline-flex items-center gap-1 border-2 border-ink rounded-full px-2.5 py-0.5 text-xs font-extrabold; }
+  .tile { @apply flex items-center justify-center shrink-0 border-[2.5px] border-ink rounded-xl; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

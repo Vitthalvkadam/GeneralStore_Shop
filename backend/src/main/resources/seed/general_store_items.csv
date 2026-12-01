@@ -1,0 +1,226 @@
+﻿item_name,category,unit_size,price_inr
+Rice,Grains & Flour,1 kg,60
+Basmati Rice,Grains & Flour,1 kg,100
+Wheat Flour / Atta,Grains & Flour,1 kg,40
+Maida,Grains & Flour,1 kg,38
+Besan,Grains & Flour,1 kg,90
+Sooji / Rava,Grains & Flour,1 kg,45
+Poha,Grains & Flour,1 kg,50
+Sabudana,Grains & Flour,1 kg,90
+Dalia,Grains & Flour,1 kg,50
+Corn Flour,Grains & Flour,500 g,45
+Multigrain Atta,Grains & Flour,1 kg,65
+Rice Flour,Grains & Flour,1 kg,45
+Toor Dal,Pulses & Dal,1 kg,160
+Moong Dal,Pulses & Dal,1 kg,130
+Masoor Dal,Pulses & Dal,1 kg,110
+Chana Dal,Pulses & Dal,1 kg,90
+Urad Dal,Pulses & Dal,1 kg,140
+Whole Moong,Pulses & Dal,1 kg,110
+Kabuli Chana,Pulses & Dal,1 kg,110
+Kala Chana,Pulses & Dal,1 kg,90
+Rajma,Pulses & Dal,1 kg,140
+Vatana / Dried Peas,Pulses & Dal,1 kg,80
+Sunflower Oil,Oil & Ghee,1 L,150
+Soybean Oil,Oil & Ghee,1 L,140
+Groundnut Oil,Oil & Ghee,1 L,180
+Mustard Oil,Oil & Ghee,1 L,160
+Coconut Oil,Oil & Ghee,500 ml,120
+Ghee,Oil & Ghee,500 ml,300
+Butter,Oil & Ghee,100 g,60
+Vanaspati,Oil & Ghee,1 kg,130
+Turmeric Powder,Spices & Masala,100 g,35
+Red Chilli Powder,Spices & Masala,100 g,40
+Coriander Powder,Spices & Masala,100 g,35
+Cumin Seeds,Spices & Masala,100 g,45
+Mustard Seeds,Spices & Masala,100 g,25
+Garam Masala,Spices & Masala,100 g,70
+Kitchen King Masala,Spices & Masala,100 g,65
+Pav Bhaji Masala,Spices & Masala,100 g,60
+Chaat Masala,Spices & Masala,100 g,50
+Black Pepper,Spices & Masala,100 g,90
+Hing,Spices & Masala,10 g,30
+Cardamom,Spices & Masala,50 g,150
+Cloves,Spices & Masala,50 g,90
+Cinnamon,Spices & Masala,50 g,50
+Bay Leaf,Spices & Masala,25 g,25
+Fenugreek Seeds,Spices & Masala,100 g,30
+Ajwain,Spices & Masala,100 g,35
+Fennel Seeds,Spices & Masala,100 g,45
+Kasuri Methi,Spices & Masala,25 g,30
+Sugar,Sugar & Salt,1 kg,50
+Jaggery,Sugar & Salt,1 kg,70
+Powdered Sugar,Sugar & Salt,500 g,45
+Salt,Sugar & Salt,1 kg,25
+Rock Salt,Sugar & Salt,500 g,35
+Black Salt,Sugar & Salt,100 g,30
+Honey,Sugar & Salt,250 g,120
+Milk,Dairy & Packaged Foods,1 L,60
+Curd,Dairy & Packaged Foods,500 g,40
+Paneer,Dairy & Packaged Foods,200 g,90
+Cheese Slices,Dairy & Packaged Foods,10 slices,120
+Cheese Spread,Dairy & Packaged Foods,200 g,120
+Cream,Dairy & Packaged Foods,200 ml,70
+Milk Powder,Dairy & Packaged Foods,500 g,200
+Buttermilk,Dairy & Packaged Foods,200 ml,15
+Tea Powder,"Tea, Coffee & Beverages",250 g,120
+Green Tea,"Tea, Coffee & Beverages",25 bags,150
+Coffee Powder,"Tea, Coffee & Beverages",100 g,150
+Instant Coffee,"Tea, Coffee & Beverages",100 g,250
+Horlicks,"Tea, Coffee & Beverages",500 g,220
+Bournvita,"Tea, Coffee & Beverages",500 g,230
+Boost,"Tea, Coffee & Beverages",500 g,220
+Drinking Chocolate,"Tea, Coffee & Beverages",200 g,150
+Glucose Powder,"Tea, Coffee & Beverages",500 g,100
+Packaged Water,"Tea, Coffee & Beverages",1 L,20
+Soda,"Tea, Coffee & Beverages",750 ml,25
+Soft Drink,"Tea, Coffee & Beverages",750 ml,45
+Juice,"Tea, Coffee & Beverages",1 L,110
+Parle-G,"Biscuits, Snacks & Namkeen",100 g,10
+Marie Biscuits,"Biscuits, Snacks & Namkeen",100 g,20
+Good Day,"Biscuits, Snacks & Namkeen",100 g,30
+Bourbon,"Biscuits, Snacks & Namkeen",100 g,30
+Oreo,"Biscuits, Snacks & Namkeen",120 g,30
+Digestive Biscuits,"Biscuits, Snacks & Namkeen",200 g,50
+Cream Biscuits,"Biscuits, Snacks & Namkeen",100 g,20
+Potato Chips,"Biscuits, Snacks & Namkeen",50 g,20
+Kurkure,"Biscuits, Snacks & Namkeen",75 g,20
+Cheetos,"Biscuits, Snacks & Namkeen",50 g,20
+Bhujia,"Biscuits, Snacks & Namkeen",200 g,50
+Mixture,"Biscuits, Snacks & Namkeen",200 g,50
+Chivda,"Biscuits, Snacks & Namkeen",200 g,50
+Peanuts,"Biscuits, Snacks & Namkeen",250 g,60
+Popcorn,"Biscuits, Snacks & Namkeen",100 g,40
+Roasted Chana,"Biscuits, Snacks & Namkeen",250 g,60
+Papad,"Biscuits, Snacks & Namkeen",200 g,50
+Fryums,"Biscuits, Snacks & Namkeen",200 g,40
+Dairy Milk,Chocolates & Candies,40 g,40
+5 Star,Chocolates & Candies,40 g,20
+KitKat,Chocolates & Candies,40 g,30
+Munch,Chocolates & Candies,15 g,10
+Perk,Chocolates & Candies,15 g,10
+Gems,Chocolates & Candies,25 g,20
+Eclairs,Chocolates & Candies,1 piece,1
+Lollipop,Chocolates & Candies,1 piece,2
+Mint Candy,Chocolates & Candies,100 g,40
+Jelly Candies,Chocolates & Candies,100 g,40
+Maggi,Instant Foods,70 g,14
+Yippee,Instant Foods,70 g,14
+Pasta,Instant Foods,500 g,100
+Macaroni,Instant Foods,500 g,90
+Instant Soup,Instant Foods,1 pack,20
+Noodles,Instant Foods,400 g,60
+Vermicelli,Instant Foods,500 g,50
+Instant Poha,Instant Foods,1 pack,30
+Instant Upma,Instant Foods,1 pack,30
+Ready-to-eat Dal,Instant Foods,250 g,100
+Mango Pickle,"Pickles, Sauces & Spreads",500 g,120
+Lemon Pickle,"Pickles, Sauces & Spreads",500 g,120
+Mixed Pickle,"Pickles, Sauces & Spreads",500 g,120
+Tomato Ketchup,"Pickles, Sauces & Spreads",500 g,100
+Green Chilli Sauce,"Pickles, Sauces & Spreads",200 g,60
+Red Chilli Sauce,"Pickles, Sauces & Spreads",200 g,60
+Soy Sauce,"Pickles, Sauces & Spreads",200 ml,60
+Vinegar,"Pickles, Sauces & Spreads",500 ml,50
+Mayonnaise,"Pickles, Sauces & Spreads",250 g,100
+Jam,"Pickles, Sauces & Spreads",500 g,150
+Peanut Butter,"Pickles, Sauces & Spreads",340 g,180
+Chocolate Spread,"Pickles, Sauces & Spreads",200 g,120
+Baking Powder,Baking Items,100 g,40
+Baking Soda,Baking Items,100 g,25
+Yeast,Baking Items,50 g,40
+Vanilla Essence,Baking Items,20 ml,30
+Custard Powder,Baking Items,100 g,50
+Cocoa Powder,Baking Items,100 g,100
+Cake Mix,Baking Items,500 g,150
+Chocolate Chips,Baking Items,100 g,100
+Dishwash Bar,Household Cleaning,1 bar,20
+Dishwash Liquid,Household Cleaning,500 ml,100
+Vim Bar,Household Cleaning,1 bar,25
+Laundry Detergent Powder,Household Cleaning,1 kg,100
+Washing Soap Bar,Household Cleaning,1 bar,20
+Fabric Softener,Household Cleaning,500 ml,120
+Floor Cleaner,Household Cleaning,1 L,100
+Toilet Cleaner,Household Cleaning,500 ml,100
+Toilet Freshener,Household Cleaning,1 unit,60
+Phenyl,Household Cleaning,1 L,80
+Glass Cleaner,Household Cleaning,500 ml,100
+Scrub Pad,Household Cleaning,1 piece,15
+Steel Scrubber,Household Cleaning,1 piece,20
+Garbage Bags,Household Cleaning,30 bags,80
+Mop Refill,Household Cleaning,1 piece,100
+Broom,Household Cleaning,1 piece,100
+Dustpan,Household Cleaning,1 piece,50
+Cleaning Cloth,Household Cleaning,1 piece,40
+Bath Soap,Personal Care & Toiletries,1 bar,35
+Handwash,Personal Care & Toiletries,250 ml,100
+Shampoo,Personal Care & Toiletries,180 ml,150
+Conditioner,Personal Care & Toiletries,180 ml,150
+Hair Oil,Personal Care & Toiletries,200 ml,120
+Toothpaste,Personal Care & Toiletries,150 g,120
+Toothbrush,Personal Care & Toiletries,1 piece,30
+Mouthwash,Personal Care & Toiletries,250 ml,150
+Face Wash,Personal Care & Toiletries,100 g,150
+Talcum Powder,Personal Care & Toiletries,100 g,80
+Deodorant,Personal Care & Toiletries,150 ml,200
+Shaving Cream,Personal Care & Toiletries,100 g,100
+Razor,Personal Care & Toiletries,1 piece,50
+Hair Comb,Personal Care & Toiletries,1 piece,30
+Nail Cutter,Personal Care & Toiletries,1 piece,50
+Cotton,Personal Care & Toiletries,100 g,50
+Ear Buds,Personal Care & Toiletries,100 pcs,50
+Sanitary Pads,Personal Care & Toiletries,1 pack,80
+Tissue Paper,Personal Care & Toiletries,1 pack,50
+Toilet Paper Roll,Personal Care & Toiletries,1 roll,40
+Baby Diapers,Baby Products,small pack,150
+Baby Wipes,Baby Products,72 pcs,100
+Baby Powder,Baby Products,100 g,100
+Baby Lotion,Baby Products,200 ml,150
+Baby Shampoo,Baby Products,200 ml,150
+Baby Soap,Baby Products,1 bar,50
+Baby Oil,Baby Products,200 ml,150
+Baby Food,Baby Products,250 g,300
+Notebook,Stationery,1 piece,40
+Pen,Stationery,1 piece,10
+Pencil,Stationery,1 piece,5
+Eraser,Stationery,1 piece,5
+Sharpener,Stationery,1 piece,5
+Ruler,Stationery,1 piece,10
+Marker,Stationery,1 piece,20
+Highlighter,Stationery,1 piece,30
+Glue Stick,Stationery,1 piece,30
+Fevicol,Stationery,100 g,60
+Scissors,Stationery,1 piece,50
+Stapler,Stationery,1 piece,100
+Staple Pins,Stationery,1 pack,20
+A4 Paper,Stationery,100 sheets,100
+Crayons,Stationery,1 pack,50
+Sketch Pens,Stationery,1 pack,60
+Tape,Stationery,1 roll,20
+Matchbox,Miscellaneous,1 box,2
+Candle,Miscellaneous,1 pack,30
+Lighter,Miscellaneous,1 piece,30
+Batteries AA,Miscellaneous,2 pcs,40
+Batteries AAA,Miscellaneous,2 pcs,40
+LED Bulb,Miscellaneous,9 W,80
+Electrical Tape,Miscellaneous,1 roll,30
+Sewing Thread,Miscellaneous,1 spool,20
+Safety Pins,Miscellaneous,1 pack,20
+Rubber Bands,Miscellaneous,1 pack,20
+Shoe Polish,Miscellaneous,1 tin,50
+Shoe Brush,Miscellaneous,1 piece,50
+Mosquito Coil,Miscellaneous,1 pack,50
+Mosquito Liquid Refill,Miscellaneous,1 refill,100
+Mosquito Spray,Miscellaneous,small can,150
+Air Freshener,Miscellaneous,250 ml,150
+Umbrella,Miscellaneous,1 piece,250
+Plastic Bucket,Miscellaneous,1 piece,150
+Mug,Miscellaneous,1 piece,40
+Water Bottle,Miscellaneous,1 piece,100
+Lunch Box,Miscellaneous,1 piece,150
+Aluminium Foil,Miscellaneous,25 m,100
+Cling Film,Miscellaneous,20 m,80
+Paper Plates,Miscellaneous,25 pcs,50
+Disposable Cups,Miscellaneous,25 pcs,50
+Disposable Spoons,Miscellaneous,25 pcs,30
+Zip Lock Bags,Miscellaneous,1 pack,50
