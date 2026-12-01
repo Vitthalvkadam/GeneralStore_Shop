@@ -21,7 +21,7 @@ First start creates the database in `backend/data/`, loads all 225 items from th
 
 | | |
 |---|---|
-| Shopkeeper login | `shopkeeper@store.com` / `Shop@12345` |
+| Shopkeeper login | email / Pass |
 | Login page | http://localhost:5173/admin/login |
 
 **Change these before real use.** Set env vars before starting the backend:
