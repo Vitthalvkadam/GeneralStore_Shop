@@ -1,3 +1,4 @@
+#Also you can use this repo to create same thing for your shop as well don't forget to share about credit and all things i have mentoined how you can run the project what things happens and how it happens
 # ShopReady – pick from home, collect in a minute
 
 React + Tailwind frontend · Spring Boot (Java 17) backend · H2 database · everything free, no API keys.
